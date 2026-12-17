@@ -1,11 +1,13 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart' as fb;
 
+// helper to format clean slug IDs
 String _cleanId(String prefix, String text) {
   final clean = text.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '_').replaceAll(RegExp(r'_+'), '_');
   return '${prefix}_$clean';
 }
 
+// auto-seed test accounts and schools into cloud firestore on startup
 Future<void> seedFirestoreIfNeeded() async {
   final firestore = FirebaseFirestore.instance;
   final auth = fb.FirebaseAuth.instance;
@@ -15,7 +17,7 @@ Future<void> seedFirestoreIfNeeded() async {
       'id': 'super_coordinator_admin',
       'email': 'admin@pacemaker.org',
       'password': 'super123',
-      'name': 'Admin',
+      'name': 'admin',
       'role': 'super_coordinator',
       'mustChangePassword': false,
     },
@@ -23,7 +25,7 @@ Future<void> seedFirestoreIfNeeded() async {
       'id': 'coordinator_judy',
       'email': 'judy@pacemaker.org',
       'password': 'coordinator123',
-      'name': 'Judy',
+      'name': 'judy',
       'role': 'coordinator',
       'mustChangePassword': false,
     },
@@ -31,19 +33,9 @@ Future<void> seedFirestoreIfNeeded() async {
       'id': 'volunteer_gift_lovet',
       'email': 'gift@pacemaker.org',
       'password': 'volunteer123',
-      'name': 'Gift Lovet',
+      'name': 'gift lovet',
       'role': 'volunteer',
-      'schoolName': "St. Paul's Gachororo",
-      'cohort': 2,
-      'mustChangePassword': false,
-    },
-    {
-      'id': 'volunteer_glory_vivian',
-      'email': 'glory@pacemaker.org',
-      'password': 'password123',
-      'name': 'Glory Vivian',
-      'role': 'volunteer',
-      'schoolName': "St. Paul's Gachororo",
+      'schoolName': "st. paul's gachororo",
       'cohort': 2,
       'mustChangePassword': false,
     },
@@ -63,16 +55,17 @@ Future<void> seedFirestoreIfNeeded() async {
       }
       final authUid = cred.user!.uid;
 
+      // save user record in firestore with clean document id
       await firestore.collection('users').doc(docId).set({
         ...acc,
         'auth_uid': authUid,
       }, SetOptions(merge: true));
     } catch (e) {
-      print('Seeding error for $email: $e');
+      print('seeding error for $email: $e');
     }
   }
 
-  // Seed default schools with clean slugs as document IDs
+  // seed default schools with slug document ids
   try {
     const schools = [
       {'slug': 'st_pauls_gachororo', 'name': "St. Paul's Gachororo", 'location': 'Juja', 'total_students': 993, 'boys': 504, 'girls': 489},
@@ -87,6 +80,6 @@ Future<void> seedFirestoreIfNeeded() async {
       await firestore.collection('schools').doc(slug).set(s, SetOptions(merge: true));
     }
   } catch (e) {
-    print('School seeding error: $e');
+    print('school seeding error: $e');
   }
 }

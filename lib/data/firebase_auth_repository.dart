@@ -3,10 +3,12 @@ import 'package:firebase_auth/firebase_auth.dart' as fb;
 import '../models/app_user.dart';
 import 'auth_repository.dart';
 
+// firebase authentication repository implementation
 class FirebaseAuthRepository implements AuthRepository {
   final fb.FirebaseAuth _auth = fb.FirebaseAuth.instance;
   final FirebaseFirestore _firestore = FirebaseFirestore.instance;
 
+  // parse string role into userrole enum
   UserRole _parseRole(String str) {
     switch (str.toLowerCase()) {
       case 'coordinator':
@@ -27,22 +29,22 @@ class FirebaseAuthRepository implements AuthRepository {
     UserRole? expectedRole,
   }) async {
     try {
+      // authenticate user with firebase auth
       final credential = await _auth.signInWithEmailAndPassword(
         email: email.trim(),
         password: password,
       );
       final uid = credential.user!.uid;
 
-      // 1. Try fetching user document by UID
+      // fetch user document from firestore
       var doc = await _firestore.collection('users').doc(uid).get();
       
-      // 2. If not found by UID, try querying by email
+      // auto-provision document if missing or deleted
       if (!doc.exists) {
         final query = await _firestore.collection('users').where('email', isEqualTo: email.trim()).get();
         if (query.docs.isNotEmpty) {
           doc = query.docs.first;
         } else {
-          // 3. Auto-provision document on the fly if deleted or missing
           final namePart = email.split('@')[0];
           final role = email.contains('admin')
               ? UserRole.superCoordinator
@@ -78,18 +80,18 @@ class FirebaseAuthRepository implements AuthRepository {
       final role = _parseRole(roleStr);
 
       if (expectedRole != null && role != expectedRole) {
-        throw AuthException('This account is not registered as a ${expectedRole.label}.');
+        throw AuthException('this account is not registered as a ${expectedRole.label}.');
       }
 
       return AppUser(
         id: doc.id,
-        name: data['name'] as String? ?? 'User',
+        name: data['name'] as String? ?? 'user',
         email: email,
         role: role,
         mustChangePassword: (data['mustChangePassword'] ?? data['must_change_password'] ?? false) as bool,
       );
     } on fb.FirebaseAuthException catch (e) {
-      throw AuthException(e.message ?? 'Authentication failed.');
+      throw AuthException(e.message ?? 'authentication failed.');
     } on AuthException {
       rethrow;
     } catch (e) {
@@ -124,7 +126,7 @@ class FirebaseAuthRepository implements AuthRepository {
 
       return AppUser(
         id: userId,
-        name: data['name'] as String? ?? 'User',
+        name: data['name'] as String? ?? 'user',
         email: data['email'] ?? user?.email ?? '',
         role: role,
         mustChangePassword: false,
