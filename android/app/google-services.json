@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073177817063",
+    "project_id": "makeuptestswe2040xa",
+    "storage_bucket": "makeuptestswe2040xa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073177817063:android:db7284b1bc9222407b5742",
+        "android_client_info": {
+          "package_name": "com.example.makeuptestswe2040xa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7_W1qD9wQwqfZX78EmwtYyrECxXIRnK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

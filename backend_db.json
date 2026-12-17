@@ -1,0 +1,510 @@
+{
+  "users": [
+    {
+      "id": "s1",
+      "name": "Admin",
+      "email": "admin@pacemaker.org",
+      "password": "super123",
+      "phone": "0700 000 000",
+      "role": "super_coordinator",
+      "school_id": null,
+      "school_name": null,
+      "cohort": null,
+      "must_change_password": false,
+      "is_active": true
+    },
+    {
+      "id": "c1",
+      "name": "Judy",
+      "email": "judy@pacemaker.org",
+      "password": "coordinator123",
+      "phone": "0711 111 111",
+      "role": "coordinator",
+      "school_id": null,
+      "school_name": null,
+      "cohort": null,
+      "must_change_password": false,
+      "is_active": true
+    },
+    {
+      "id": "v1",
+      "name": "Gift Lovet",
+      "email": "gift@pacemaker.org",
+      "password": "volunteer123",
+      "phone": "0722 222 222",
+      "role": "volunteer",
+      "school_id": "sc1",
+      "school_name": "St. Paul's Gachororo",
+      "cohort": 2,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 4, Grade 5",
+      "subjects": "Mathematics, Science"
+    },
+    {
+      "id": "d1",
+      "name": "Glory Vivian",
+      "email": "glory@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 001",
+      "role": "volunteer",
+      "school_id": "sc1",
+      "school_name": "St. Paul's Gachororo",
+      "cohort": 2,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 5, Grade 8",
+      "subjects": "Creative Arts, Pre-Technical Studies"
+    },
+    {
+      "id": "d2",
+      "name": "Abigael Wanjiku",
+      "email": "abigael@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 002",
+      "role": "volunteer",
+      "school_id": "sc1",
+      "school_name": "St. Paul's Gachororo",
+      "cohort": 1,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 3",
+      "subjects": "English Language Activities"
+    },
+    {
+      "id": "d3",
+      "name": "Mirriam",
+      "email": "mirriam@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 003",
+      "role": "volunteer",
+      "school_id": "sc1",
+      "school_name": "St. Paul's Gachororo",
+      "cohort": 1,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 4, Grade 5",
+      "subjects": "English, Kiswahili"
+    },
+    {
+      "id": "d4",
+      "name": "Clariss",
+      "email": "clariss@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 004",
+      "role": "volunteer",
+      "school_id": "sc4",
+      "school_name": "Kiwanja Primary",
+      "cohort": 2,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 6",
+      "subjects": "Mathematics"
+    },
+    {
+      "id": "d5",
+      "name": "Aida",
+      "email": "aida@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 005",
+      "role": "volunteer",
+      "school_id": "sc5",
+      "school_name": "Mathare Primary",
+      "cohort": 1,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 2, Grade 3",
+      "subjects": "Mathematical Activities"
+    },
+    {
+      "id": "d6",
+      "name": "Natasha",
+      "email": "natasha@pacemaker.org",
+      "password": "password123",
+      "phone": "0700 000 006",
+      "role": "volunteer",
+      "school_id": "sc6",
+      "school_name": "Githurai Primary",
+      "cohort": 2,
+      "must_change_password": false,
+      "is_active": true,
+      "classes": "Grade 7",
+      "subjects": "Integrated Science"
+    }
+  ],
+  "schools": [
+    {
+      "id": "sc1",
+      "name": "St. Paul's Gachororo",
+      "location": "Juja",
+      "total_students": 993,
+      "boys": 504,
+      "girls": 489
+    },
+    {
+      "id": "sc2",
+      "name": "Maua Primary",
+      "location": "Maua",
+      "total_students": 0,
+      "boys": 0,
+      "girls": 0
+    },
+    {
+      "id": "sc3",
+      "name": "KU Primary",
+      "location": "Kenyatta University",
+      "total_students": 0,
+      "boys": 0,
+      "girls": 0
+    },
+    {
+      "id": "sc4",
+      "name": "Kiwanja Primary",
+      "location": "Kasarani",
+      "total_students": 0,
+      "boys": 0,
+      "girls": 0
+    },
+    {
+      "id": "sc5",
+      "name": "Mathare Primary",
+      "location": "Mathare",
+      "total_students": 0,
+      "boys": 0,
+      "girls": 0
+    },
+    {
+      "id": "sc6",
+      "name": "Githurai Primary",
+      "location": "Githurai",
+      "total_students": 0,
+      "boys": 0,
+      "girls": 0
+    }
+  ],
+  "attendance": {
+    "v1": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:00:00.000Z",
+        "check_out": "2026-12-14T12:00:00.000Z"
+      },
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:11:00.000Z",
+        "check_out": "2026-12-15T12:05:00.000Z"
+      },
+      "2026-12-16": {
+        "check_in": "2026-12-16T05:22:00.000Z",
+        "check_out": "2026-12-16T12:10:00.000Z"
+      }
+    },
+    "d1": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:07:00.000Z",
+        "check_out": "2026-12-14T12:13:00.000Z"
+      },
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:18:00.000Z",
+        "check_out": "2026-12-15T12:18:00.000Z"
+      }
+    },
+    "d2": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:14:00.000Z",
+        "check_out": "2026-12-14T12:26:00.000Z"
+      },
+      "2026-12-16": {
+        "check_in": "2026-12-16T05:36:00.000Z",
+        "check_out": "2026-12-16T12:36:00.000Z"
+      }
+    },
+    "d3": {
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:32:00.000Z",
+        "check_out": "2026-12-15T12:44:00.000Z"
+      },
+      "2026-12-16": {
+        "check_in": "2026-12-16T05:03:00.000Z",
+        "check_out": "2026-12-16T12:49:00.000Z"
+      }
+    },
+    "d4": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:28:00.000Z",
+        "check_out": "2026-12-14T12:52:00.000Z"
+      },
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:39:00.000Z",
+        "check_out": "2026-12-15T12:57:00.000Z"
+      },
+      "2026-12-16": {
+        "check_in": "2026-12-16T05:10:00.000Z",
+        "check_out": "2026-12-16T13:02:00.000Z"
+      }
+    },
+    "d5": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:35:00.000Z",
+        "check_out": "2026-12-14T13:05:00.000Z"
+      },
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:06:00.000Z",
+        "check_out": "2026-12-15T13:10:00.000Z"
+      },
+      "2026-12-16": {
+        "check_in": "2026-12-16T05:17:00.000Z",
+        "check_out": "2026-12-16T13:15:00.000Z"
+      }
+    },
+    "d6": {
+      "2026-12-14": {
+        "check_in": "2026-12-14T05:02:00.000Z",
+        "check_out": "2026-12-14T13:18:00.000Z"
+      },
+      "2026-12-15": {
+        "check_in": "2026-12-15T05:13:00.000Z",
+        "check_out": "2026-12-15T13:23:00.000Z"
+      }
+    }
+  },
+  "learners": {
+    "d1": [
+      {
+        "id": "dl1",
+        "name": "Maurice Kameme",
+        "gender": "Boy",
+        "level": "Letter level"
+      },
+      {
+        "id": "dl2",
+        "name": "David King",
+        "gender": "Boy",
+        "level": "Word level"
+      },
+      {
+        "id": "dl3",
+        "name": "Juliet Ajiema",
+        "gender": "Girl",
+        "level": "Beginner"
+      },
+      {
+        "id": "dl4",
+        "name": "Daniel Otieno",
+        "gender": "Boy",
+        "level": "Paragraph"
+      },
+      {
+        "id": "dl5",
+        "name": "Moses Chweya",
+        "gender": "Boy",
+        "level": "Story"
+      }
+    ],
+    "d2": [
+      {
+        "id": "dl6",
+        "name": "Winrose Abigael",
+        "gender": "Girl",
+        "level": "Letter level"
+      },
+      {
+        "id": "dl7",
+        "name": "Martha Ojiro",
+        "gender": "Girl",
+        "level": "Word level"
+      },
+      {
+        "id": "dl8",
+        "name": "John Ndungu",
+        "gender": "Boy",
+        "level": "Beginner"
+      },
+      {
+        "id": "dl9",
+        "name": "Margaret Simiyu",
+        "gender": "Girl",
+        "level": "Paragraph"
+      }
+    ]
+  },
+  "sessions": {
+    "d1": [
+      {
+        "number": 1,
+        "date": "2026-10-14T21:00:00.000Z",
+        "attendance": {
+          "dl1": false,
+          "dl2": true,
+          "dl3": true,
+          "dl4": false,
+          "dl5": true
+        },
+        "progress": {},
+        "notes": {}
+      },
+      {
+        "number": 2,
+        "date": "2026-10-21T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": true,
+          "dl3": true,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {},
+        "notes": {}
+      },
+      {
+        "number": 3,
+        "date": "2026-10-28T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": true,
+          "dl3": false,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {
+          "dl1": "Improving",
+          "dl2": "No change",
+          "dl4": "Improving",
+          "dl5": "No change"
+        },
+        "notes": {}
+      },
+      {
+        "number": 4,
+        "date": "2026-11-04T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": true,
+          "dl3": true,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {
+          "dl1": "No change",
+          "dl3": "Improving",
+          "dl4": "No change"
+        },
+        "notes": {}
+      },
+      {
+        "number": 5,
+        "date": "2026-11-11T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": false,
+          "dl3": true,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {
+          "dl3": "No change",
+          "dl5": "Improving",
+          "dl1": "Improving"
+        },
+        "notes": {
+          "dl1": "Knows 18 letters now"
+        }
+      },
+      {
+        "number": 6,
+        "date": "2026-11-18T21:00:00.000Z",
+        "attendance": {
+          "dl1": false,
+          "dl2": true,
+          "dl3": true,
+          "dl4": true,
+          "dl5": false
+        },
+        "progress": {
+          "dl2": "No change",
+          "dl4": "Improving"
+        },
+        "notes": {}
+      },
+      {
+        "number": 7,
+        "date": "2026-11-25T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": true,
+          "dl3": true,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {
+          "dl1": "No change",
+          "dl3": "Improving",
+          "dl4": "No change"
+        },
+        "notes": {}
+      },
+      {
+        "number": 8,
+        "date": "2026-12-02T21:00:00.000Z",
+        "attendance": {
+          "dl1": true,
+          "dl2": true,
+          "dl3": true,
+          "dl4": false,
+          "dl5": true
+        },
+        "progress": {
+          "dl2": "Improving",
+          "dl3": "No change",
+          "dl5": "Improving",
+          "dl1": "Improving"
+        },
+        "notes": {
+          "dl1": "Read three simple words aloud"
+        }
+      },
+      {
+        "number": 9,
+        "date": "2026-12-09T21:00:00.000Z",
+        "attendance": {
+          "dl1": false,
+          "dl2": true,
+          "dl3": true,
+          "dl4": true,
+          "dl5": true
+        },
+        "progress": {
+          "dl2": "No change",
+          "dl4": "Improving",
+          "dl5": "No change"
+        },
+        "notes": {}
+      }
+    ]
+  },
+  "announcements": [
+    {
+      "id": "a2",
+      "sender_id": "c1",
+      "sender_name": "Judy",
+      "message": "Bi-Weekly Training this Friday 9:00 AM at Memorial Park. Don't be late",
+      "type": "coordinator",
+      "audience": "Everyone",
+      "status": "sent",
+      "sent_at": "2026-07-27T04:30:00.000Z",
+      "created_at": "2026-07-27T04:30:00.000Z",
+      "read_by": []
+    },
+    {
+      "id": "a1",
+      "sender_id": "c1",
+      "sender_name": "Judy",
+      "message": "Share pictures of you in your TaRL camps",
+      "type": "coordinator",
+      "audience": "Everyone",
+      "status": "sent",
+      "sent_at": "2026-07-25T10:30:00.000Z",
+      "created_at": "2026-07-25T10:30:00.000Z",
+      "read_by": []
+    }
+  ],
+  "saved_plans": {}
+}
