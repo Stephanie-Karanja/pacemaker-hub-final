@@ -18,7 +18,7 @@ This project was developed by a team of three members. While the initial Flutter
 * **Automated Slug Generation:** Built the ID slug generation algorithm that sanitizes school names into document IDs (e.g., turning *"St. Paul's Gachororo"* into `st_pauls_gachororo`).
 * **Map-Merge Strategy:** Designed a fallback algorithm in `getSchools()` that merges live Firestore snapshot documents with default baseline schools, ensuring data integrity.
 
-### **3. Core Architecture & AI Assistant Backend**
+### **3. Core Architecture & AI Assistant Backend ([@Stephanie-Karanja]) **
 * **Repository Architecture:** Implemented abstract repository contracts (`SchoolRepository`, `AssistantRepository`, `VolunteerRepository`, `AuthRepository`) decoupled from UI controllers, enabling a dual-backend strategy (Dart REST server & Cloud Firestore).
 * **AI Teaching Assistant Engine:** Developed `FirestoreAssistantRepository` to construct 5-day TaRL reading progressions, CBC classroom lesson plans, and interactive quizzes/games aligned with KICD standards.
 * **Plan Persistence:** Serialized complex lesson plan models into Cloud Firestore sub-collections (`users/{userId}/assistant_plans`), enabling plan saving and cross-device retrieval.
