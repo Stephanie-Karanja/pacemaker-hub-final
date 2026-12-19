@@ -1,10 +1,10 @@
-# Pacemaker Hub — Educational Platform Backend
+# Pacemaker Hub :Educational Platform Backend
 
 A Flutter application built to support educational intervention programs in Kenya, supporting **Competency-Based Curriculum (CBC)** and **Teaching at the Right Level (TaRL)** methodologies across primary schools.
 
 ---
 
-## 👥 Team Contributions & Responsibilities
+## Team Contributions & Responsibilities
 
 This project was developed by a team of three members. While the initial Flutter frontend UI structure was provided, our team designed, built, and integrated the complete backend infrastructure, data persistence layer, and authentication services.
 
@@ -18,14 +18,14 @@ This project was developed by a team of three members. While the initial Flutter
 * **Automated Slug Generation:** Built the ID slug generation algorithm that sanitizes school names into document IDs (e.g., turning *"St. Paul's Gachororo"* into `st_pauls_gachororo`).
 * **Map-Merge Strategy:** Designed a fallback algorithm in `getSchools()` that merges live Firestore snapshot documents with default baseline schools, ensuring data integrity.
 
-### **3. Core Architecture & AI Assistant Backend ([@Stephanie-Karanja]) **
+### **3. Core Architecture & AI Assistant Backend ([@Stephanie-Karanja] (https://github.com/Stephanie-Karanja)) **
 * **Repository Architecture:** Implemented abstract repository contracts (`SchoolRepository`, `AssistantRepository`, `VolunteerRepository`, `AuthRepository`) decoupled from UI controllers, enabling a dual-backend strategy (Dart REST server & Cloud Firestore).
 * **AI Teaching Assistant Engine:** Developed `FirestoreAssistantRepository` to construct 5-day TaRL reading progressions, CBC classroom lesson plans, and interactive quizzes/games aligned with KICD standards.
 * **Plan Persistence:** Serialized complex lesson plan models into Cloud Firestore sub-collections (`users/{userId}/assistant_plans`), enabling plan saving and cross-device retrieval.
 
 ---
 
-## 🛠️ Tech Stack & Architecture Choices
+##  Tech Stack & Architecture Choices
 
 * **Frontend:** Flutter & Dart (Provided base UI layer)
 * **Backend Databases:** Cloud Firestore & Dart HTTP REST Server (`bin/server.dart`)
@@ -35,7 +35,7 @@ This project was developed by a team of three members. While the initial Flutter
 
 ---
 
-## 🚀 Getting Started
+## Starting off
 
 1. **Install Dependencies:**
    ```bash
